@@ -1,0 +1,1 @@
+详细见 [The log-structured merge-tree (LSM-tree)](http://link.springer.com/article/10.1007/s002360050048)
